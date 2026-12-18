@@ -290,3 +290,6 @@ sup{font-size:.5em;vertical-align:super;line-height:0}
 @media(max-width:640px){.amacbar .pc{display:none}.hero h1{font-size:34px}.hero .lead{font-size:16px}}
 @media(max-width:380px){.hero h1{font-size:31px}}
 @media(max-width:640px){.sec-h h2{font-size:24px}.sec-lead{text-align:left}}
+.g-pic img[src$="meshi.jpg"]{object-fit:contain}
+.g-pic:has(img[src$="meshi.jpg"]){background:#30378b}
+.g-pic img[src$="ale.jpg"]{object-position:50% 42%}
